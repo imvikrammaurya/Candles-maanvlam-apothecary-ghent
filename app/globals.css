@@ -1,0 +1,450 @@
+@import "tailwindcss";
+
+/* Maanvlam: midnight apothecary. Near-black + aubergine + oxblood, amber-gold glow, parchment text. */
+:root {
+  --night: #0d0a0c;
+  --night-2: #1a1216;
+  --aub: #2a1720;
+  --oxblood: #6b1f2a;
+  --oxblood-2: #8c2a38;
+  --amber: #e9a54c;
+  --amber-hi: #f6c27a;
+  --brass: #c79a5b;
+  --parch: #efe5d3;
+  --smoke: #b7a995;
+  --line: rgba(199, 154, 91, 0.28);
+  --line-soft: rgba(239, 229, 211, 0.12);
+}
+
+@theme inline {
+  --color-night: var(--night);
+  --color-night-2: var(--night-2);
+  --color-aub: var(--aub);
+  --color-oxblood: var(--oxblood);
+  --color-oxblood-2: var(--oxblood-2);
+  --color-amber: var(--amber);
+  --color-amber-hi: var(--amber-hi);
+  --color-brass: var(--brass);
+  --color-parch: var(--parch);
+  --color-smoke: var(--smoke);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --font-serif: var(--font-serif-var), "Iowan Old Style", Georgia, serif;
+  --font-mono: var(--font-mono-var), ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+html {
+  background: var(--night);
+  color: var(--parch);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  background:
+    radial-gradient(120vmax 80vmax at 85% -10%, rgba(107, 31, 42, 0.32), transparent 60%),
+    radial-gradient(90vmax 70vmax at -10% 40%, rgba(42, 23, 32, 0.9), transparent 70%),
+    var(--night);
+  background-attachment: fixed;
+  overflow-x: clip;
+}
+::selection {
+  background: var(--amber);
+  color: var(--night);
+}
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+img {
+  max-width: 100%;
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 88rem;
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+  @media (min-width: 640px) {
+    .wrap {
+      padding-inline: 2rem;
+    }
+  }
+  @media (min-width: 1280px) {
+    .wrap {
+      padding-inline: 3rem;
+    }
+  }
+  .kicker {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brass);
+  }
+  .mono {
+    font-family: var(--font-mono);
+  }
+  .display {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    font-size: clamp(3rem, 9vw, 8.5rem);
+  }
+  .serif-lg {
+    font-weight: 400;
+    line-height: 1.02;
+    letter-spacing: -0.015em;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+  }
+  .serif-md {
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    font-size: clamp(2rem, 4vw, 3.25rem);
+  }
+  .glow-text {
+    color: var(--amber-hi);
+    text-shadow: 0 0 28px rgba(233, 165, 76, 0.45);
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0.75rem 1.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition:
+      background-color 0.3s,
+      color 0.3s,
+      box-shadow 0.4s,
+      border-color 0.3s;
+  }
+  .btn-amber {
+    background: var(--amber);
+    color: var(--night);
+    box-shadow: 0 0 0 rgba(233, 165, 76, 0);
+  }
+  .btn-amber:hover {
+    background: var(--amber-hi);
+    box-shadow: 0 0 40px rgba(233, 165, 76, 0.45);
+  }
+  .btn-ghost {
+    border: 1px solid var(--line);
+    color: var(--parch);
+  }
+  .btn-ghost:hover {
+    border-color: var(--amber);
+    color: var(--amber-hi);
+  }
+  /* Apothecary label: double hairline frame with brass corners */
+  .label {
+    position: relative;
+    border: 1px solid var(--line);
+    outline: 1px solid var(--line);
+    outline-offset: -6px;
+  }
+  .hair {
+    border-color: var(--line);
+  }
+  .prose-night p,
+  .prose-night li {
+    color: rgba(239, 229, 211, 0.88);
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+  .prose-night > * + * {
+    margin-top: 1.15rem;
+  }
+  .prose-night h2 {
+    margin-top: 2.6rem;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    line-height: 1.15;
+    color: var(--parch);
+  }
+  .prose-night h3 {
+    margin-top: 1.8rem;
+    font-size: 1.4rem;
+    color: var(--parch);
+  }
+  .prose-night ul {
+    list-style: none;
+    padding: 0;
+  }
+  .prose-night ul li {
+    position: relative;
+    padding-left: 1.6rem;
+  }
+  .prose-night ul li::before {
+    content: "";
+    position: absolute;
+    left: 0.2rem;
+    top: 0.72em;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--amber);
+    box-shadow: 0 0 10px var(--amber);
+  }
+  .prose-night a {
+    color: var(--amber-hi);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}
+
+/* Grain: one static tiled SVG noise, fixed, composited once */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@layer components {
+/* ---------- Candle flame micro-animation (transform/opacity only) ---------- */
+.flame {
+  position: relative;
+  width: 0.7em;
+  height: 1.3em;
+  transform-origin: 50% 100%;
+  animation: flicker 2.8s ease-in-out infinite;
+}
+.flame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50% 50% 45% 45% / 62% 62% 38% 38%;
+  background: radial-gradient(60% 55% at 50% 72%, #fff6dc 0 25%, #ffcf6e 45%, #e9a54c 65%, rgba(233, 120, 40, 0) 80%);
+  filter: blur(0.4px);
+}
+.flame::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -0.2em;
+  width: 3.2em;
+  height: 3.2em;
+  translate: -50% 35%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(233, 165, 76, 0.35), rgba(233, 165, 76, 0) 65%);
+  animation: halo 2.8s ease-in-out infinite;
+}
+}
+@keyframes flicker {
+  0%,
+  100% {
+    transform: scale(1, 1) rotate(-1deg);
+  }
+  20% {
+    transform: scale(0.96, 1.05) rotate(1.5deg);
+  }
+  45% {
+    transform: scale(1.03, 0.95) rotate(-2deg);
+  }
+  70% {
+    transform: scale(0.98, 1.08) rotate(1deg);
+  }
+}
+@keyframes halo {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  45% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 0.7;
+  }
+}
+
+/* ---------- Scroll reveals ---------- */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--d, 0s);
+}
+.js [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+}
+/* Mask reveal for photos: a curtain of night lifts away */
+.js [data-mask] {
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 1.2s cubic-bezier(0.7, 0, 0.2, 1);
+}
+.js [data-mask].is-in {
+  clip-path: inset(0 0 0 0);
+}
+
+/* ---------- Marquee ---------- */
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 60s linear infinite;
+}
+.marquee-wrap:hover .marquee {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- Ingredient vials ---------- */
+.vial {
+  position: relative;
+  display: block;
+  width: 3.1rem;
+  height: 8.5rem;
+  border-radius: 0.5rem 0.5rem 1.6rem 1.6rem;
+  border: 1px solid rgba(239, 229, 211, 0.28);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02) 40%, rgba(255, 255, 255, 0.1));
+  overflow: hidden;
+}
+.vial::before {
+  /* cork */
+  content: "";
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  top: -1px;
+  height: 0.9rem;
+  border-radius: 2px 2px 0 0;
+  background: linear-gradient(#8a6a48, #5a4430);
+}
+.vial-liquid {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: var(--fill, 60%);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--c, #e9a54c) 85%, white 15%), var(--c, #e9a54c));
+  opacity: 0.62;
+  transition: opacity 0.4s;
+}
+.vial-glow {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 9rem;
+  height: 9rem;
+  translate: -50% 30%;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--c, #e9a54c) 55%, transparent), transparent 65%);
+  opacity: 0;
+  transition: opacity 0.5s;
+  pointer-events: none;
+}
+.vial-btn:hover .vial-liquid,
+.vial-btn:focus-visible .vial-liquid,
+.vial-btn[aria-pressed="true"] .vial-liquid {
+  opacity: 1;
+}
+.vial-btn:hover .vial-glow,
+.vial-btn:focus-visible .vial-glow,
+.vial-btn[aria-pressed="true"] .vial-glow {
+  opacity: 1;
+}
+
+/* ---------- Match strike scroll scene (driven by --p on .strike) ---------- */
+.strike {
+  --p: 0;
+  --a: clamp(0, var(--p) / 0.32, 1); /* match travels across the striker */
+  --lit: clamp(0, (var(--p) - 0.3) / 0.06, 1); /* match head ignites */
+  --b: clamp(0, (var(--p) - 0.36) / 0.24, 1); /* match travels to the wick */
+  --c: clamp(0, (var(--p) - 0.58) / 0.08, 1); /* wick catches */
+  --d: clamp(0, (var(--p) - 0.72) / 0.18, 1); /* match withdraws, goes out */
+}
+.strike-match {
+  transform: translate3d(calc((var(--a) * 34vw) + (var(--b) * 8vw) - 30vw + (var(--d) * 30vw)), calc(var(--b) * -18vh + var(--d) * 30vh), 0) rotate(calc(-8deg - var(--b) * 30deg));
+  opacity: calc(1 - var(--d) * 0.9);
+}
+.strike-match-flame {
+  opacity: calc(var(--lit) * (1 - var(--d)));
+  transform: scale(calc(0.4 + var(--lit) * 0.6));
+}
+.strike-spark {
+  opacity: calc(var(--lit) * (1 - var(--b) * 3));
+}
+.strike-wick-flame {
+  opacity: var(--c);
+  transform: scale(calc(0.3 + var(--c) * 0.7));
+}
+.strike-room {
+  opacity: calc(var(--c) * 0.95);
+}
+.strike-line-1 {
+  opacity: calc(1 - var(--lit));
+}
+.strike-line-2 {
+  opacity: calc(var(--lit) - var(--c));
+}
+.strike-line-3 {
+  opacity: var(--c);
+}
+
+/* Cursor lamp: one large pre-rendered disc moved with transform (composited, no repaint) */
+.lamp-disc {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 240vmax;
+  height: 240vmax;
+  margin: -120vmax 0 0 -120vmax;
+  pointer-events: none;
+  z-index: 65;
+  background: radial-gradient(
+    circle closest-side,
+    rgba(246, 194, 122, 0.1) 0%,
+    rgba(233, 165, 76, 0.05) 7%,
+    rgba(13, 10, 12, 0) 12%,
+    rgba(13, 10, 12, 0.22) 19%,
+    rgba(13, 10, 12, 0.42) 27%,
+    rgba(13, 10, 12, 0.42) 100%
+  );
+  will-change: transform;
+  transition: opacity 0.6s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .flame,
+  .flame::after,
+  .marquee {
+    animation: none;
+  }
+  .js [data-reveal],
+  .js [data-mask] {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+    transition: none;
+  }
+  .strike {
+    --p: 0.95 !important;
+  }
+}

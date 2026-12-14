@@ -1,0 +1,35 @@
+# Maanvlam
+
+> Maanvlam is a midnight candle apothecary in Patershol, Ghent (Belgium): ten numbered, never-reformulated scented candle formulas of Belgian rapeseed wax and Ghent beeswax, hand-poured into smoked glass, each jar with a batch number and pour date. Online shop shipping to Belgium, the Netherlands, Luxembourg, the EU, UK, Switzerland and Norway. (Demo store: placeholder domain, sample reviews.)
+
+- Shop address: Kraanlei 31, 9000 Gent, Belgium. Counter hours: Wed–Fri 16:00–22:00, Sat 13:00–23:00, Sun 13:00–18:00.
+- Sizes: Vial 80 g (€24, ~18 h), Apothecary 220 g (€48–56, ~50 h), Cabinet 450 g (€82–90, ~95 h).
+- Free delivery in BE/NL/LU over €80. 30-day returns on unlit candles. Refills at the shop for 25% less.
+
+## Shop
+- [All ten formulas](https://maanvlam.example.com/shop/)
+- [No. 01 Oxblood & Oud](https://maanvlam.example.com/shop/oxblood-oud/): plum, saffron, leather, oud
+- [No. 02 Night-Blooming Jasmine](https://maanvlam.example.com/shop/night-blooming-jasmine/): jasmine sambac, tuberose, musk
+- [No. 03 Smoked Tea & Leather](https://maanvlam.example.com/shop/smoked-tea-leather/): lapsang souchong, birch tar, leather
+- [No. 04 Beeswax & Myrrh](https://maanvlam.example.com/shop/beeswax-myrrh/): beeswax, myrrh, cold stone
+- [No. 05 Black Fig & Cassis](https://maanvlam.example.com/shop/black-fig-cassis/): fig, blackcurrant bud, cedar
+- [No. 06 Bitter Orange Tincture](https://maanvlam.example.com/shop/bitter-orange-tincture/): Seville orange, petitgrain, clove
+- [No. 07 Incense & Wet Stone](https://maanvlam.example.com/shop/incense-wet-stone/): frankincense, mineral rain, iris
+- [No. 08 Absinthe & Vetiver](https://maanvlam.example.com/shop/absinthe-vetiver/): wormwood accord, anise, vetiver
+- [No. 09 Tobacco Flower](https://maanvlam.example.com/shop/tobacco-flower/): nicotiana, tobacco leaf, hay
+- [No. 10 Amber Resin & Labdanum](https://maanvlam.example.com/shop/amber-resin-labdanum/): labdanum, styrax, vanilla
+- [Collections](https://maanvlam.example.com/collections/): Nocturnes (winter), The Pharmacopoeia, The Smoke Room
+- [Ritual gift box builder](https://maanvlam.example.com/gift-sets/)
+- [Scent finder quiz](https://maanvlam.example.com/scent-finder/)
+
+## Help
+- [Candle care guide](https://maanvlam.example.com/candle-care/)
+- [FAQ](https://maanvlam.example.com/faq/)
+- [Shipping & returns](https://maanvlam.example.com/shipping-returns/)
+- [Contact & visit](https://maanvlam.example.com/contact/)
+- [Wholesale](https://maanvlam.example.com/wholesale/)
+
+## Journal
+- [Why candles tunnel](https://maanvlam.example.com/journal/why-candles-tunnel/)
+- [Patershol after dark](https://maanvlam.example.com/journal/patershol-after-dark/)
+- [Top, heart and base notes](https://maanvlam.example.com/journal/reading-a-scent-formula/)

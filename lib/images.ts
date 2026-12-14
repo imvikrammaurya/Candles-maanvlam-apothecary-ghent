@@ -1,0 +1,35 @@
+// Licence-free Unsplash night photography, downloaded to /public/images and resized by scripts/make-images.mjs
+// (AVIF + WebP at 480/768/1200/1600). w/h = source dimensions. Photos with readable third-party labels were excluded.
+export const images = {
+  "hero-jar": { w: 2000, h: 1333, alt: "A candle burning inside a glass jar, glowing amber in a dark room" },
+  "pillar-close": { w: 2000, h: 3617, alt: "A tall flame rising from a pale pillar candle against black" },
+  "orange-taper": { w: 2000, h: 1333, alt: "A slim orange taper candle burning in the dark" },
+  "yellow-stub": { w: 2000, h: 4333, alt: "The blue-hearted flame of a short candle stub in darkness" },
+  "tall-pillar": { w: 2000, h: 1739, alt: "A single pillar candle with a steady flame on a black background" },
+  "tapers-group": { w: 2000, h: 1330, alt: "Five taper candles of different heights burning in a dim room" },
+  "twisted-pillar": { w: 2000, h: 3000, alt: "A twisted white pillar candle lit in front of a softly glowing second candle" },
+  "tealight-mirror": { w: 2000, h: 3000, alt: "A small candle reflected in a black mirror surface" },
+  "tapers-glow": { w: 2000, h: 1330, alt: "Close-up of several taper flames glowing warm against the dark" },
+  "amber-bowl": { w: 2000, h: 1500, alt: "A low candle in a metal dish casting a pool of amber light" },
+  "melted-wax": { w: 2000, h: 2667, alt: "A candle burned down into a mound of melted wax under warm light" },
+  "jar-shelf": { w: 2000, h: 1333, alt: "Rows of antique glass apothecary jars with gold labels on white shelves" },
+  "amber-bottle": { w: 2000, h: 3000, alt: "An amber glass apothecary bottle with a blank round label" },
+  "brown-bottles": { w: 2000, h: 1333, alt: "Two small amber glass bottles lying on linen" },
+  vials: { w: 2000, h: 1335, alt: "Old stoppered glass vials and tincture bottles on a wooden table" },
+  "petal-oil": { w: 2000, h: 1334, alt: "Dried petals and botanicals steeping in golden oil behind glass" },
+  "match-stand": { w: 2000, h: 1333, alt: "A lit match standing upright beside a spent match" },
+  "match-flare": { w: 2000, h: 3000, alt: "A match head flaring into a blue and gold flame" },
+  "match-hand": { w: 2000, h: 2667, alt: "A hand holding a burning match against a midnight-blue background" },
+  "smoke-wax": { w: 2000, h: 1335, alt: "A ribbon of smoke rising from a freshly snuffed candle" },
+  "amber-smoke": { w: 2000, h: 1335, alt: "Soft amber smoke curling through warm light" },
+  "dark-pillar": { w: 2000, h: 2667, alt: "A large flame on a wide pillar candle in near darkness" },
+  candlestick: { w: 2000, h: 3000, alt: "An unlit white taper on a slender candlestick in a dark room" },
+  "blue-flame": { w: 2000, h: 2656, alt: "A candle flame with a blue base burning in the dark" },
+  "many-tapers": { w: 2000, h: 1125, alt: "Dozens of thin votive tapers burning together" },
+  "hand-tealight": { w: 2000, h: 3020, alt: "A hand cradling a lit tealight with more candles glowing behind" },
+  "window-pillar": { w: 2000, h: 2500, alt: "Pillar candles burning on a sill in front of a dark window" },
+  "bottle-candle": { w: 2000, h: 1600, alt: "Two candles in dark glass bottles, one just extinguished and smoking" },
+  "red-candle": { w: 2000, h: 1333, alt: "A small red candle burning in front of blurred warm lights" },
+} as const;
+
+export type ImageName = keyof typeof images;
